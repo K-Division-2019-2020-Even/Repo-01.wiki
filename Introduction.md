@@ -15,7 +15,7 @@ https://youtu.be/dhIP_1CvrSk
 ####  Required Material and Components:
 ####  In order to build a robot of our idea we would first need to decide on the following:
 
-#### 1.  Microcontroller type
+#### 1. Microcontroller type
 #### 2. Sensors required 
 #### 3. Motors required
 #### 4. Robot chassis material
