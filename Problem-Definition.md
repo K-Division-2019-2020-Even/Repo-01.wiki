@@ -14,7 +14,7 @@
 |6|Do you want the machine to run on battery or by charging using electricity?|On battery|Constraint|
 |7|Do you want the machine to dust the space or even collect the garbage which are bigger in size?|Both|Constraint|
 |8|What is the area which the machine needs to clean?||Constraint|
-|9|What are the features that you want to have in the machine?| It must indicate when the bin in the machine is filled.*  It must take short period of time to clean the given area * It must detect the dust/garbage * It must detect and avoid obstacles |Function|
+|9|What are the features that you want to have in the machine?|  1} It must indicate when the bin in the machine is filled. 2} It must take short period of time to clean the given area. 3} It must detect the dust/garbage. 4} It must detect and avoid obstacles |Function|
 
 ##  Basic Survey and Requirements
 |Sl.No.|Observation from surveys|Requirements|
