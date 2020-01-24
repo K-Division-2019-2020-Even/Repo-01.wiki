@@ -1,5 +1,5 @@
 # Introduction
-### Changes in social and living environment require supporting works in home and office.Electronics, Mechatronics and Informatics are key technologies to achieve the support system. A robot, which is made by their integration, is expected to be the main equipment. Floor cleaning is usually a tedious, boring and repetitive task and thus a clear candidate for the application of robotics. Researchers in artificial intelligence and robotics have made huge efforts, but it is still an open problem because of unstructured environment of the cleaning operation.
+### Changes in social and living environment require supporting works in home and office.Electronics, Mechatronics and Informatics are key technologies to achieve the support system. A robot, which is made by their integration, is expected to be the main equipment. Floor cleaning is usually a tedious, boring and repetitive task and thus a clear candidate for the application of robotics. Researchers in artificial intelligence and robotics have made huge efforts, but it is still an open problem because of unstructured environment of the cleaning operation.Households of today are becoming smarter and more automated. Home automation delivers convenience and creates more time for people. Domestic robots are entering the homes and people’s daily lives, but it is yet a relatively new and immature market. However, a growth is predicted and the adoption of domestic robots is evolving. Several robotic vacuum cleaners are available on the market but only few ones implement wet cleaning of floors. The purpose of this project is to design and implement a Vacuum Robot Autonomous and Manual via Phone Application. Vacuum Cleaner Robot is designed to make cleaning process become easier rather than by using manual vacuum. The main objective of this project is to design and implement a vacuum robot prototype by using Arduino Mega, Arduino Shield, LDR Sensor, Real Time Clock, Motor Shield L293D, Ultrasonic Sensor, and IR Sensor and to achieve the goal of this project. Vacuum Robot will have several criteria that are user-friendly.
 
 ## Existing solutions
 
@@ -28,11 +28,25 @@
 
 ### 3. Then a controller is finalized based upon cost, availability and support from manufacturer.
 
+![](https://circuitdigest.com/sites/default/files/inlineimages/Ultrasonic-Sensor-HC-SR04.jpg)
+
 ### Sensors Required:
 ### Ultrasonic Sensor consists of two circular eyes out of which one is used to transmit the US signal and the other to receive the US rays. The time taken by the rays to get transmitted and received back is calculated by the microcontroller. Now, since the time and speed of sound is known we can calculate the distance by the following formulae.
 
 ### Distance = Time x Speed of Sound divided by 2
 ### The value is divided by two since the ray travels forward and backward covering the same distance.
+
+
+### Motors required:
+### There are quite a lot a motors used in the field of robotics the most used ones are the Stepper and Servo motor. Since this project does not have any complicated actuators or rotary encoder we will be using a normal PMDC Motor. But our battery is a bit bulky and heavy hence we use four motors to drive our robot all four being the same PMDC motors. But it is advisable to set into stepper and servo motors once you get comfortable with PMDC motors.
+
+### Battery capacity:
+### Selecting the battery capacity should be our last part of work because it purely depends on your chassis and motors. Here our battery should drive a vacuum cleaner which draws about 3-5A and four PMDC motors. Hence we will require a heavy battery. I have chosen 12V 20Ah SLAB (Sealed lead acid battery) and its pretty bulky making our robot get four PMDC motors to pull this bulky guy.
+### Most of the equipment required are explained above, the other required equipment are
+### 1.DC Vacuum Cleaner 
+### 2.Motor driver (L293D)
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/Arduino-vacuum-cleaner-robot-using-IR-and-ultrasonic-sensor.gif)
 
 ![](https://circuitdigest.com/sites/default/files/inlineimages/Arduino-based-obstacle-avoiding-robot.jpg)
 
@@ -45,3 +59,7 @@
 ### 3. Efficient
 ### 4. Easy to use
 ### 5. Reduce manual work
+### 6. Minimal maintenance
+### 7. Ideal for people with disabilities
+### 8. Able to go under furniture and around corners
+### 9. Systematic cleaning
