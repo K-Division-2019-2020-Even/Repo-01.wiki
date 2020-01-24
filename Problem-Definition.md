@@ -5,24 +5,24 @@
 
 
 |Sl.no.|Questions|Answers|Objective\Functions\constraints|
-|---|---|----|------|
+|---|---|----|-----|
 |1|Should the machine be automatic or manual?|The machine must be semi-automatic|Objective|
 |2|The machine should be fixed or portable?|The machine must be portable|Objective|
-|3|What should be the size of the machine?||Constraint|
-|4|What can the cost of the machine be?||Constraint|  
+|3|What should be the size of the machine?|1.5 inch x 2.5 inch x 3 inch|Constraint|
+|4|What can the cost of the machine be?|Rs.4000|Constraint|  
 |5|For how much time must the machine be working?|3 hours|Constraint|
 |6|Do you want the machine to run on battery or by charging using electricity?|On battery|Constraint|
-|7|Do you want the machine to dust the space or even collect the garbage which are bigger in size?|Both|Constraint|
-|8|What is the area which the machine needs to clean?||Constraint|
+|7|Do you want the machine to dust the space or even collect the garbage which is bigger in size?|Both|Constraint|
+|8|What is the area which the machine needs to clean? |60 inch x 60 inch|Constraint|
 |9|What are the features that you want to have in the machine?|  1} It must indicate when the bin in the machine is filled. 2} It must take short period of time to clean the given area. 3} It must detect the dust/garbage. 4} It must detect and avoid obstacles |Function|
 
 ##  Basic Survey and Requirements
 |Sl.No.|Observation from surveys|Requirements|
 |------|-----------------|-------|
-|1|Size of the machine||
+|1|Size of the machine|1.5 inch x 2.5 inch x 3 inch|
 |2|Minimum time of operation|3 hours|
-|3|Cost||
-|4|||
+|3|Cost|Rs.4000|
+
 
 ## Identifying the Client's Objectives
 |Sl.No.|Objective|
@@ -35,7 +35,7 @@
 |Sl.No.|Constraints|
 |-----|------|
 |1|Machine should be light weighted|
-|2|Dimensions:|
+|2|Dimensions:1.5 inch x 2.5 inch x 3 inch|
 |3|The machine must take short short time to clean the given area|
 |4|The machine must work for a minimum of 3 hours continuously|
 |5|Cost of the machine must not exceed |
@@ -45,7 +45,7 @@
 |-----|------|
 |1|Cleaning the given space|
 |2|It must take short period of time to clean the given area|
-|3|Detect dust/ garbage|
+|3|Detect dust/ garbage |
 |4|Detect and avoid obstacles that come in the way|
 |5|Indicate when the bin in the machine is completely filled|
 
