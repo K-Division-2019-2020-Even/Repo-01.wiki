@@ -63,3 +63,8 @@
 ### 7. Ideal for people with disabilities
 ### 8. Able to go under furniture and around corners
 ### 9. Systematic cleaning
+
+
+
+### reference
+https://www.researchgate.net/publication/232724007_The_Social_Impact_of_a_Systematic_Floor_Cleaner
