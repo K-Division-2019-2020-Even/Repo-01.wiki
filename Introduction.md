@@ -13,3 +13,7 @@
 ### 3. Efficient
 ### 4. Easy to use
 ### 5. Reduce manual work
+### 6. Minimal maintaince
+### 7. Ideal for people with disabalities
+### 8. Able to go under furnitures and around corners
+### 9. Systematic cleaning
