@@ -9,7 +9,7 @@
 |1|Should the machine be automatic or manual?|The machine must be semi-automatic|Objective|
 |2|The machine should be fixed or portable?|The machine must be portable|Objective|
 |3|What should be the size of the machine?|1.5 feet x 2.5 feet x 3 feet|Constraint|
-|4|What can the cost of the machine be?|Rs.4000|Constraint|  
+|4|What can the cost of the machine be?|Rs.3000|Constraint|  
 |5|For how much time must the machine be working?|3 hours|Constraint|
 |6|Do you want the machine to run on battery or by charging using electricity?|On battery|Constraint|
 |7|Do you want the machine to dust the space or even collect the garbage which is bigger in size?|Both|Function|
@@ -50,4 +50,4 @@
 |5|Indicate when the bin in the machine is completely filled|
 
 ## PROBLEM DEFINITION
-### Design a semi-automatic floor cleaning bot, which is able to clean the given area ,it should be portable, and user-friendly. The machine must not be more than 1.5 feet x 2.5 feet x 3 feet in dimensions, should take short time to clean the given area, must work for a minimum of 3 hours continuously and cost of the machine must not exceed Rs.4000. The machine must detect the dust/garbage, must avoid obstacles and also indicate when the bin in the machine is completely filled.
+### Design a semi-automatic floor cleaning bot, which is able to clean the given area ,it should be portable, and user-friendly. The machine must not be more than 1.5 feet x 2.5 feet x 3 feet in dimensions, should take short time to clean the given area, must work for a minimum of 3 hours continuously and cost of the machine must not exceed Rs.3000. The machine must detect the dust/garbage, must avoid obstacles and also indicate when the bin in the machine is completely filled.
