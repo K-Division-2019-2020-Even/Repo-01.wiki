@@ -9,7 +9,7 @@
 |1|Should the machine be automatic or manual?|The machine must be semi-automatic|Objective|
 |2|The machine should be fixed or portable?|The machine must be portable|Objective|
 |3|What should be the size of the machine?|1.5 feet x 2.5 feet x 3 feet|Constraint|
-|4|What can the cost of the machine be?|Rs.4000|Constraint|  
+|4|What can the cost of the machine be?|Rs.3000|Constraint|  
 |5|For how much time must the machine be working?|3 hours|Constraint|
 |6|Do you want the machine to run on battery or by charging using electricity?|On battery|Constraint|
 |7|Do you want the machine to dust the space or even collect the garbage which is bigger in size?|Both|Function|
