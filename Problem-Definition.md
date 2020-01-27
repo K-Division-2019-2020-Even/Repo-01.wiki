@@ -21,7 +21,7 @@
 |------|-----------------|-------|
 |1|Size of the machine|1.5 feet x 2.5 feet x 3 feet|
 |2|Minimum time of operation|3 hours|
-|3|Cost|Rs.4000|
+|3|Cost|Rs.3000|
 
 
 ## Identifying the Client's Objectives
@@ -38,7 +38,7 @@
 |1|Dimensions:1.5 feet x 2.5 feet x 3 feet|
 |2|The machine must take short short time to clean the given area|
 |3|The machine must work for a minimum of 3 hours continuously|
-|4|Cost of the machine must not exceed Rs.4000|
+|4|Cost of the machine must not exceed Rs.3000|
 
 ## Establish Functions
 |Sl.No.|Functions|
