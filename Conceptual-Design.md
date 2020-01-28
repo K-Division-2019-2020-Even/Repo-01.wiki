@@ -22,3 +22,7 @@
 #### 19. It should be able to convert electrical energy into light or sound energy. 
 #### 20. It must be able to notify the user when it is turned off.
 
+
+
+## Function Tree
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/explo.jpg)
