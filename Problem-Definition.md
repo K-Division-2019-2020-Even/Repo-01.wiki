@@ -35,7 +35,7 @@
 ## Identify Constraints
 |Sl.No.|Constraints|
 |-----|------|
-|1|Dimensions:1.5 feet x 2.5 feet x 3 feet|
+|1|Dimensions of the machine :1.5 feet x 2.5 feet x 3 feet|
 |2|The machine must take short short time to clean the given area|
 |3|The machine must work for a minimum of 3 hours continuously|
 |4|Cost of the machine must not exceed Rs.3000|
