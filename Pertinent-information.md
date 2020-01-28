@@ -9,6 +9,9 @@
 ## Hom-Bot Robot Vacuum Cleaner 
 https://youtu.be/dhIP_1CvrSk
 
+## Automatic Broom 
+https://youtu.be/ptgnlgt5k5A
+
 
 ## DIY Smart Vacuum Cleaning Robot using Arduino
 
