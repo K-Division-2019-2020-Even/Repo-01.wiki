@@ -19,7 +19,8 @@
 #### 16. It should be easy to handle and must have provision of a grip.
 #### 17. It should be able to notify its position with the help of sound.
 #### 18. It should be able to convert electrical energy into mechanical energy. 
-#### 19. It should be able to convert electrical energy into light or sound energy.
+#### 19. It should be able to convert electrical energy into light or sound energy.  
 
 
 ## Function Tree
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/func%20tree.jpg)
