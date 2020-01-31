@@ -50,4 +50,4 @@
 |5|Indicate when the bin in the machine is completely filled|
 
 ## PROBLEM DEFINITION
-### Design a semi-automatic floor cleaning bot, which is able to clean the given area ,it should be portable, and user-friendly. The machine must not be more than 1.5 feet x 2.5 feet x 3 feet in dimensions, should take short time to clean the given area, must work for a minimum of 3 hours continuously and cost of the machine must not exceed Rs.3000. The machine must detect the dust/garbage, must avoid obstacles and also indicate when the bin in the machine is completely filled.
+### Design a semi-automatic floor cleaning bot, which is able to clean the given area ,it should be portable, and user-friendly. The machine must not be more than 1.5 feet x 2.5 feet x 3 feet in dimensions, should take short time to clean the given area, must work for a minimum of 3 hours continuously and cost of the machine must not exceed Rs.3000. The machine must avoid obstacles and also indicate when the bin in the machine is completely filled.
