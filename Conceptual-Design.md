@@ -25,4 +25,4 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/function%20tree.png)
 
 ## Function Cluster
-![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/func%20cluster.jpg)
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/function%20cluster.png)
