@@ -7,14 +7,15 @@
 |Sl.no.|Questions|Answers|Objective\Functions\constraints|
 |---|---|----|-----|
 |1|Should the machine be automatic or manual?|The machine must be semi-automatic|Objective|
-|2|The machine should be fixed or portable?|The machine must be portable|Objective|
-|3|What should be the size of the machine?|1.5 ft x 2.5 ft x 3 ft|Constraint|
-|4|What can the cost of the machine be?|Rs.3000|Constraint|  
-|5|For how much time must the machine be working?|3 hours|Constraint|
-|6|Do you want the machine to run on battery or by charging using electricity?|On battery|Constraint|
-|7|Do you want power backup?|Both|Function|
-|8|What is the area which the machine needs to clean? |5 feet x 5 feet|Constraint|
-|9|What are the features that you want to have in the machine?|  1} It must indicate when the bin in the machine is filled. 2} It must take short period of time to clean the given area. 3}It must detect and avoid obstacles |Function|
+|2|The machine should be fixed or portable?|The machine must be portable and light weighted|Objective|
+|3|Do you need a very high efficiency cleaning system or a moderate cleaning system|High efficiency|Objective|
+|4|What should be the size of the machine?|1.5 ft x 2.5 ft x 3 ft|Constraint|
+|5|What can the cost of the machine be?|Rs.3000|Constraint|  
+|6|For how much time must the machine be working?|3 hours|Constraint|
+|7|Do you want the machine to run on battery or by charging using electricity?|On electricity|Function|
+|8|Do you want the machine to collect and store only dust or both dust and garbage of larger size?|Both|Function|
+|9|What is the area which the machine needs to clean? |Given area|Constraint|
+|10|What are the features that you want to have in the machine?|  1} It must indicate when the bin in the machine is filled. 2}It must detect and avoid obstacles |Function|
 
 ##  Basic Survey and Requirements
 |Sl.No.|Observation from surveys|Requirements|
