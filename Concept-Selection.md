@@ -26,7 +26,7 @@
 |Cleaning efficiency|8|--|+|++|Datum|
 |Acceptance of command|7|++|++|+|Datum|
 |Cost|6|--|-|-|Datum|
-|Portability|5|+|++|+|Datum|
+|Portability|5|-|++|+|Datum|
 |||||||
 |+ Score||37|50|37|0|
 |- Score||28|6|12|0|
@@ -37,21 +37,21 @@
 ## Justification Chart
 |DESIGN IDEA|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-----------|---------|-----------|-------------|
-|The Edge Master|Mode of working|++||
-||Cleaning efficiency|--||
-||Acceptance of command|++||
-||Cost|--||
-||Portability|+||
-|THE PHONE CONTROLLED BOT|Mode of working|++||
-||Cleaning efficiency|+||
-||Acceptance of command|++||
-||Cost|-||
-||Portability|++||
-|THE VACUUM BOX|Mode of working|+||
-||Cleaning efficiency|++||
-||Acceptance of command|+||
-||Cost|--||
-||Portability|+||
+|The Edge Master|Mode of working|++|It is automatic and no manual work is needed|
+||Cleaning efficiency|--|it cleans mostly the edges so efficiency is low|
+||Acceptance of command|++|since it is completely automatic there is no necessity of giving the command|
+||Cost|--|since it automatic and more sensors are used cost is high|
+||Portability|-|since the casing material is metal it is heavy and portability is difficult |
+|THE PHONE CONTROLLED BOT|Mode of working|++|it is semi controlled and is controlled by the phone |
+||Cleaning efficiency|+|the cleaning is done by brushes and the collection of the dust is done by vaccum|
+||Acceptance of command|++|the acceptance  of command is done through through ardiuno|
+||Cost|-|the sensors are used which  costs a bit high|
+||Portability|++|as the casing material is acrylic and light weight hence portability is easy|
+|THE VACUUM BOX|Mode of working|+|it is semi controlled and uses the remote to control|
+||Cleaning efficiency|++|the cleaning is done by the vaccum hence the efficiency is high|
+||Acceptance of command|+|it readily accepts the command from the remote|
+||Cost|--|as  lot of materials are used the cost is high|
+||Portability|+|it is moved by the help chain and wheels so the portability is easy|
 |THE MAGICAL HANDLE|Mode of working|Datum|-|
 ||Cleaning efficiency|Datum|-|
 ||Acceptance of command|Datum|-|
