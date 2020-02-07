@@ -1,7 +1,7 @@
 # Concept Selection
 
 ## Design 1 : THE EDGE MASTER
-![]()
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%201-1.jpg)
 ## Design 2 : THE PHONE CONTROLLED BOT
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%202.jpg)
 ## Design 3 : THE VACUUM BOX__
@@ -28,9 +28,9 @@
 |Cost|6|--|-|-|Datum|
 |Portability|5|-|++|+|Datum|
 |||||||
-|+ Score||37|50|37|0|
-|- Score||28|6|12|0|
-|Total||9|44|25|0|
+|+ Score||27|50|37|0|
+|- Score||33|6|12|0|
+|Total||-6|44|25|0|
 ### The Selected Design is : The Phone Controlled Bot 
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%202.jpg)
 
