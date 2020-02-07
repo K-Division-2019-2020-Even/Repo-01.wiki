@@ -30,4 +30,28 @@
 |+ Score|||50|37|0|
 |- Score|||6|12|0|
 |Total|||44|25|0|
-## The Selected Design is : The Phone Controlled Bot 
+### The Selected Design is : The Phone Controlled Bot 
+
+## Justification Chart
+|DESIGN IDEA|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|-----------|---------|-----------|-------------|
+||Mode of working|||
+||Cleaning efficiency|||
+||Acceptance of command|||
+||Cost|||
+||Portability|||
+|THE PHONE CONTROLLED BOT|Mode of working|||
+||Cleaning efficiency|||
+||Acceptance of command|||
+||Cost|||
+||Portability|||
+|THE VACUUM BOX|Mode of working|||
+||Cleaning efficiency|||
+||Acceptance of command|||
+||Cost|||
+||Portability|||
+|THE MAGICAL HANDLE|Mode of working|||
+||Cleaning efficiency|||
+||Acceptance of command|||
+||Cost|||
+||Portability|||
