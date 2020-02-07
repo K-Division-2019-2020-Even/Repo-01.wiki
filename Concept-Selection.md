@@ -37,11 +37,11 @@
 ## Justification Chart
 |DESIGN IDEA|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-----------|---------|-----------|-------------|
-|The Edge Master|Mode of working|||
-||Cleaning efficiency|++||
-||Acceptance of command|--||
-||Cost|++||
-||Portability|--||
+|The Edge Master|Mode of working|++||
+||Cleaning efficiency|--||
+||Acceptance of command|++||
+||Cost|--||
+||Portability|+||
 |THE PHONE CONTROLLED BOT|Mode of working|++||
 ||Cleaning efficiency|+||
 ||Acceptance of command|++||
