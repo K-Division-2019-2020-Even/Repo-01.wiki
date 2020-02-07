@@ -38,20 +38,20 @@
 |DESIGN IDEA|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-----------|---------|-----------|-------------|
 |The Edge Master|Mode of working|++|It is automatic and no manual work is needed|
-||Cleaning efficiency|--|it cleans mostly the edges so efficiency is low|
-||Acceptance of command|++|since it is completely automatic there is no necessity of giving the command|
-||Cost|--|since it automatic and more sensors are used cost is high|
-||Portability|-|since the casing material is metal it is heavy and portability is difficult |
-|THE PHONE CONTROLLED BOT|Mode of working|++|it is semi controlled and is controlled by the phone |
-||Cleaning efficiency|+|the cleaning is done by brushes and the collection of the dust is done by vaccum|
-||Acceptance of command|++|the acceptance  of command is done through through ardiuno|
-||Cost|-|the sensors are used which  costs a bit high|
-||Portability|++|as the casing material is acrylic and light weight hence portability is easy|
-|THE VACUUM BOX|Mode of working|+|it is semi controlled and uses the remote to control|
-||Cleaning efficiency|++|the cleaning is done by the vaccum hence the efficiency is high|
-||Acceptance of command|+|it readily accepts the command from the remote|
-||Cost|--|as  lot of materials are used the cost is high|
-||Portability|+|it is moved by the help chain and wheels so the portability is easy|
+||Cleaning efficiency|--|It cleans mostly the edges so efficiency is low|
+||Acceptance of command|++|Since it is completely automatic there is no necessity of giving the command|
+||Cost|--|Since it automatic and more sensors are used cost is high|
+||Portability|-|Since the casing material is metal it is heavy and portability is difficult |
+|THE PHONE CONTROLLED BOT|Mode of working|++|It is semi controlled and is controlled by the phone |
+||Cleaning efficiency|+|The cleaning is done by brushes and the collection of the dust is done by vaccum|
+||Acceptance of command|++|The acceptance  of command is done through through ardiuno|
+||Cost|-|The sensors are used which  costs a bit high|
+||Portability|++|As the casing material is acrylic and light weight hence portability is easy|
+|THE VACUUM BOX|Mode of working|+|It is semi controlled and uses the remote to control|
+||Cleaning efficiency|++|The cleaning is done by the vaccum hence the efficiency is high|
+||Acceptance of command|+|It readily accepts the command from the remote|
+||Cost|--|As lot of materials are used the cost is high|
+||Portability|+|It is moved by the help chain and wheels so the portability is easy|
 |THE MAGICAL HANDLE|Mode of working|Datum|-|
 ||Cleaning efficiency|Datum|-|
 ||Acceptance of command|Datum|-|
