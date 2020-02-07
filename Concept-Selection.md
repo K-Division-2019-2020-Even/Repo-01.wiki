@@ -1,9 +1,33 @@
 # Concept Selection
 
 ## Design 1 : 
-## Design 2 : PHONE CONTROLLED BOT
+## Design 2 : THE PHONE CONTROLLED BOT
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%202.jpg)
 ## Design 3 : THE VACUUM BOX__
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%204.jpg)
 ## Design 4 : THE MAGICAL HANDLE
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%203.jpg)
+
+## Weightage for the stated objectives
+
+|Sl.no.|OBJECTIVES| WEIGHTAGE |
+|---|---|----|
+|1.|Mode of working|9|
+|2.|Cleaning efficiency|8|
+|3.|Acceptance of command|7|
+|4.|Cost|6|
+|5.|Portability|5|
+## PUGH CHART
+
+|Objectives|Weightage|             |The Phone Controlled bot|The Vacuum Box|The Magical Handle|
+|------|---------|-------------|------------------------|--------------|------------------|
+|Mode of working|9||++|+|Datum|
+|Cleaning efficiency|8||+|++|Datum|
+|Acceptance of command|7||++|+|Datum|
+|Cost|6||-|-|Datum|
+|Portability|5||++|+|Datum|
+|||||||
+|+ Score|||50|37|0|
+|- Score|||6|12|0|
+|Total|||44|25|0|
+## The Selected Design is : The Phone Controlled Bot 
