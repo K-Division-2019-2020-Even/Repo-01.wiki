@@ -5,7 +5,7 @@
 #### 2. It must accept electrical energy.
 #### 3. It must clean the given space.
 #### 4. It should accept the given command.
-#### 5. It should collect the dust or garbage.
+#### 5. It should collect the dust and garbage.
 #### 6. It must store the collected dust or garbage.
 #### 7. It must notify the beginning of the process.
 #### 8. It must notify the ending of the process.
