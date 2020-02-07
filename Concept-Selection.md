@@ -1,6 +1,7 @@
 # Concept Selection
 
-## Design 1 : 
+## Design 1 : THE EDGE MASTER
+![]()
 ## Design 2 : THE PHONE CONTROLLED BOT
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%202.jpg)
 ## Design 3 : THE VACUUM BOX__
@@ -19,39 +20,40 @@
 |5.|Portability|5|
 ## PUGH CHART
 
-|Objectives|Weightage|             |The Phone Controlled bot|The Vacuum Box|The Magical Handle|
+|Objectives|Weightage|The Edge Master|The Phone Controlled bot|The Vacuum Box|The Magical Handle|
 |------|---------|-------------|------------------------|--------------|------------------|
-|Mode of working|9||++|+|Datum|
-|Cleaning efficiency|8||+|++|Datum|
-|Acceptance of command|7||++|+|Datum|
-|Cost|6||-|-|Datum|
-|Portability|5||++|+|Datum|
+|Mode of working|9|++|++|+|Datum|
+|Cleaning efficiency|8|--|+|++|Datum|
+|Acceptance of command|7|++|++|+|Datum|
+|Cost|6|--|-|-|Datum|
+|Portability|5|+|++|+|Datum|
 |||||||
-|+ Score|||50|37|0|
-|- Score|||6|12|0|
-|Total|||44|25|0|
+|+ Score||37|50|37|0|
+|- Score||28|6|12|0|
+|Total||9|44|25|0|
 ### The Selected Design is : The Phone Controlled Bot 
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/Design%202.jpg)
 
 ## Justification Chart
 |DESIGN IDEA|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-----------|---------|-----------|-------------|
-||Mode of working|||
-||Cleaning efficiency|||
-||Acceptance of command|||
-||Cost|||
-||Portability|||
-|THE PHONE CONTROLLED BOT|Mode of working|||
-||Cleaning efficiency|||
-||Acceptance of command|||
-||Cost|||
-||Portability|||
-|THE VACUUM BOX|Mode of working|||
-||Cleaning efficiency|||
-||Acceptance of command|||
-||Cost|||
-||Portability|||
-|THE MAGICAL HANDLE|Mode of working|||
-||Cleaning efficiency|||
-||Acceptance of command|||
-||Cost|||
-||Portability|||
+|The Edge Master|Mode of working|||
+||Cleaning efficiency|++||
+||Acceptance of command|--||
+||Cost|++||
+||Portability|--||
+|THE PHONE CONTROLLED BOT|Mode of working|++||
+||Cleaning efficiency|+||
+||Acceptance of command|++||
+||Cost|-||
+||Portability|++||
+|THE VACUUM BOX|Mode of working|+||
+||Cleaning efficiency|++||
+||Acceptance of command|+||
+||Cost|--||
+||Portability|+||
+|THE MAGICAL HANDLE|Mode of working|Datum|-|
+||Cleaning efficiency|Datum|-|
+||Acceptance of command|Datum|-|
+||Cost|Datum|-|
+||Portability|Datum|-|   
