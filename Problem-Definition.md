@@ -39,7 +39,7 @@
 ## Identify Constraints
 |Sl.No.|Constraints|
 |-----|------|
-|1|Dimensions of the machine :1.5 feet x 2.5 feet x 3 feet|
+|1|Dimensions of the machine :1.5 ft x 2.5 ft x 3 ft|
 |2|The machine must work for a minimum of 3 hours continuously|
 |3|Cost of the machine must not exceed Rs.3000|
 
