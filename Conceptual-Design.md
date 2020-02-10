@@ -24,7 +24,7 @@
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/function%20tree.png)
 
 ## Function Cluster
-![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/function%20cluster.png)
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/CLUSTERINGG.png)
 
 ## The subsystems of the machine are
 #### Working unit
