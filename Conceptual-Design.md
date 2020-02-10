@@ -21,7 +21,7 @@
 
 
 ## Function Tree
-![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/function%20tree.png)
+![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/TREE.png)
 
 ## Function Cluster
 ![](https://github.com/K-Division-2019-2020-Even/Repo-01/blob/master/CLUSTERINGG.png)
